@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+
+<header class="hero">
+  <span class="badge">&#9679; Real-time QR Threat Analysis</span>
+  <h1>Scan Before You <span class="glow-text">Trust</span></h1>
+  <p class="lead">QRShield decodes any QR code and analyzes its link for phishing, scams, and malware indicators, before you ever open it.</p>
+  <div class="hero-buttons">
+    <a href="/scan#camera" class="btn btn-primary">&#128247; Scan QR Code</a>
+    <a href="/scan#upload" class="btn btn-outline">&#11014; Upload QR Code</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>15+</b><span>Security Checks</span></div>
+    <div class="stat"><b>0-100</b><span>Risk Score</span></div>
+    <div class="stat"><b>100%</b><span>Local Analysis</span></div>
+  </div>
+</header>
+
+<section class="section" id="features">
+  <h2 class="section-title">Powerful <span class="glow-text">Features</span></h2>
+  <div class="grid">
+    <div class="card"><div class="icon">&#128247;</div><h3>Live Camera Scanner</h3><p>Scan QR codes instantly using your laptop or phone camera.</p></div>
+    <div class="card"><div class="icon">&#128444;</div><h3>Image Upload</h3><p>Upload a screenshot or photo of a QR code and extract its link.</p></div>
+    <div class="card"><div class="icon">&#128270;</div><h3>Smart URL Analysis</h3><p>Detects keywords, shorteners, IP-based links, fake brands, and more.</p></div>
+    <div class="card"><div class="icon">&#128200;</div><h3>Risk Score</h3><p>A clear 0-100 score with plain-English reasons for every finding.</p></div>
+    <div class="card"><div class="icon">&#128337;</div><h3>Scan History</h3><p>Every scan is saved with date, time, status, and score.</p></div>
+    <div class="card"><div class="icon">&#128274;</div><h3>Privacy Friendly</h3><p>QR decoding happens in your browser. Analysis runs on your own server.</p></div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <h2 class="section-title">How It <span class="glow-text">Works</span></h2>
+  <div class="grid steps">
+    <div class="card"><div class="num">1</div><h3>Scan or Upload</h3><p>Use the camera or choose an image.</p></div>
+    <div class="card"><div class="num">2</div><h3>Extract URL</h3><p>The QR code is decoded into text.</p></div>
+    <div class="card"><div class="num">3</div><h3>Analyze</h3><p>Flask runs the security checks.</p></div>
+    <div class="card"><div class="num">4</div><h3>Get Verdict</h3><p>See the score, reasons, and advice.</p></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="card about">
+    <h2 class="section-title" style="margin-top:0">About <span class="glow-text">QRShield</span></h2>
+    <p>"Quishing" (QR phishing) is a growing attack where criminals place fake QR codes on posters, parking meters, and emails to steal passwords and payments. QRShield is a college cybersecurity project that helps users check where a QR code leads <b>before</b> opening it.</p>
+    <p>Built with HTML, CSS, JavaScript, and Python Flask. No tool can guarantee a link is safe, so always stay cautious.</p>
+  </div>
+</section>
+
+{% endblock %}
